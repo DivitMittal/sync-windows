@@ -34,3 +34,7 @@ sw push
 ```
 
 This approach allows for seamless version control and synchronization of my Windows environment configuration.
+
+## License
+
+[MIT](./LICENSE), except the Firefox code in `AppData/Roaming/Mozilla/Firefox/Profiles/custom-default/chrome/` that comes from others: `utils/` is [MrOtherGuy/fx-autoconfig](https://github.com/MrOtherGuy/fx-autoconfig) and `CSS/fx-csshacks/` is [MrOtherGuy/firefox-csshacks](https://github.com/MrOtherGuy/firefox-csshacks), both MPL-2.0.
